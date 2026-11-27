@@ -2,7 +2,7 @@
   "version": "v0.4",
   "project": {
     "name": "Gram defects, phase escape, and exact rounding",
-    "description": "Verified submission scope: 29 of 29 principal manuscript claim records, restricted to the declarations selected by each Comparator configuration. Gram defects, phase escape, and exact rounding. All 29 principal claims fully formalized using mathlib and original Apache-2.0 proofs. Exact coverage is tracked in paper/ALIGNMENT.json. Local full builds, axiom audits and NanoDa plus Lean kernel comparisons completed; trusted registry verification is an external gate.",
+    "description": "Every non-Hadamard real sign matrix has a direction of strictly negative curvature when its entries are allowed to vary through complex phases. We prove an energy-only criterion for unique one-entry repair and construct infinitely many matrices trapped under every one-entry and two-entry sign change. Further results classify rank-two Gram defects and provide constructive phase escape and exact rounding certificates. See README.md for the main theorem statements, RESULTS.md for further results, paper/main.pdf for proofs and citations, and TECHNICAL.md for formalization coverage and build details.",
     "authors": [
       "Joshua Mark"
     ],

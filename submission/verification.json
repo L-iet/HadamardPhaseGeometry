@@ -1,5 +1,5 @@
 {
-  "evidenceVerifiedAtUTC": "2026-11-27T03:23:51.314240+00:00",
+  "evidenceVerifiedAtUTC": "2026-11-27T03:44:19.739404+00:00",
   "proofBuild": "passed",
   "axiomAudit": "passed",
   "localComparator": "passed dual-kernel checks, using fresh acceptance or revalidated byte-identical exported-proof receipts as recorded per group",

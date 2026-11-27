@@ -1,0 +1,18 @@
+{
+  "updatedAtUTC": "2026-11-27T03:43:46.787016+00:00",
+  "previousPublishedCommit": "2cab8a9cbc16b01a60083a4e8b94b2df0940b6e2",
+  "changedField": "formalization.yaml: project.description",
+  "oldMetadataSHA256": "8bd4440c0e424a16e00f494ac29cc79a85a4ba1593a3cb3596dd7cb686d5c50b",
+  "newMetadataSHA256": "ac4c811e41e517c7dea19225fc4ed499de629937921b9b2fcdd2a1dc2f2dd977",
+  "onlyDescriptionChanged": true,
+  "allLeanSourcesTargetsAndBuildInputsUnchanged": true,
+  "proofChecksRerun": false,
+  "reason": "Plain-English project summaries only. Actual prior build, axiom-audit and kernel evidence is retained, with unchanged proof bytes; original check timestamps are preserved.",
+  "comparisonReports": [
+    {
+      "path": "submission/local-comparator-result.json",
+      "previousReportSHA256": "ec756043db2146ce066114f11e7d0611d2afb8c2532cda343a0c83366d3b0a4a",
+      "exportsUnchanged": true
+    }
+  ]
+}

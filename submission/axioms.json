@@ -1270,7 +1270,7 @@
     "AxiomAudit.lean": "c28e5603e8c105a3568a1e11529672a2001e0c62682d7c75ae653f1ee5f2dc55",
     "Challenge.lean": "104e4fd70d546cae987d036ac5365f819556607e5d94b2d9965337e3adbab025",
     "comparator.json": "595e4e5409be41cb2a06d842988058fb5172ecc72bdd3fbe338afd1c882c2896",
-    "formalization.yaml": "8bd4440c0e424a16e00f494ac29cc79a85a4ba1593a3cb3596dd7cb686d5c50b",
+    "formalization.yaml": "ac4c811e41e517c7dea19225fc4ed499de629937921b9b2fcdd2a1dc2f2dd977",
     "lake-manifest.json": "bfc8334f02a3464388e9348b47757518572488433a5e3781f4c3eaf16d10c4c2",
     "lakefile.toml": "5705f6b24c658931d01bcbf530713d6ad665e660855c4b89c1307ad4a15a71ad",
     "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -1338,5 +1338,6 @@
     "submission/SCOPE.json": "1bedc0d72c033373eef89f92e79a0567c38cf94fae2257596c9b59f6e44628b8"
   },
   "nonProofMaintenance": "submission/nonproof-maintenance.json",
-  "inventoryUpdatedAtUTC": "2026-11-27T03:23:18.693715+00:00"
+  "inventoryUpdatedAtUTC": "2026-11-27T03:23:18.693715+00:00",
+  "metadataDescriptionMaintenance": "submission/metadata-description-maintenance.json"
 }
