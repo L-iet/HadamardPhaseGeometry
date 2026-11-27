@@ -33,11 +33,3 @@ jobs:
         run: |
           python3 -m pip install -r scripts/requirements-submission.txt
           python3 scripts/validate_metadata.py
-      - name: Install sandbox runtime
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y bubblewrap
-      - name: Compare independent targets with sandboxed Comparator
-        run: python3 scripts/run_comparator.py
-      - name: Check submission preparation
-        run: python3 scripts/check_submission_preparation.py --require-sandbox

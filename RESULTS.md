@@ -4,13 +4,13 @@ The [README](README.md) highlights three leading theorems. The leading results a
 
 ## Exact quantization of rank-two defects
 
-Suppose $n$ is divisible by four and $E=HH^{\mathsf T}-nI_n$ is nonzero of real rank two. There is an integer $1\le a\le n/2$ such that
+Suppose $`n`$ is divisible by four and $`E=HH^{\mathsf T}-nI_n`$ is nonzero of real rank two. There is an integer $`1\le a\le n/2`$ such that
 
 $$
 \|E\|_F^2=8a(n-a),\qquad |\det H|=n^{(n-2)/2}(n-2a).
 $$
 
-Its two nonzero eigenvalues are $\pm2\sqrt{a(n-a)}$. Whenever an order-$n$ Hadamard matrix exists, flipping $a$ signs in one row attains each listed value.
+Its two nonzero eigenvalues are $`\pm2\sqrt{a(n-a)}`$. Whenever an order-$`n`$ Hadamard matrix exists, flipping $`a`$ signs in one row attains each listed value.
 
 ## Additional proved results
 
