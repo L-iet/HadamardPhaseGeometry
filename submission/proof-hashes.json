@@ -62,9 +62,9 @@
   "scripts/refresh_paper_bundle.py": "d325a7ee181f15bf453a5400438da482e1407cbd98326f9dabdbe1490156d862",
   "scripts/run_comparator.py": "1719d2b8ca774ab7fc35ed63a9042733a8815f8eea4e50882d6a089e3c049fdb",
   "scripts/run_local_comparator.py": "495799526413f82608fca5666dde240227a458700158f58d0a1dae733b0d9368",
-  "scripts/submission_scope.py": "f2ad5fbe536960b2d67f5903a8491ac586d43b5f8156d39409882c0a904e54f1",
+  "scripts/submission_scope.py": "b0727b8c3e76580a60ae3029c8e16781242e3e8c9cf6a93c7df49c4dff8afd96",
   "scripts/test_submission_checks.py": "0c9683e30c46ba9b0862c139e7535242a48bae399c5ddbdc5019a9a91d8a03ed",
-  "scripts/test_submission_scope.py": "4c5031e42db0f860bb80259466429dbc7a62a6a03d4d50aa7d9bfeedf3590d4f",
+  "scripts/test_submission_scope.py": "e5968648baed0b26e8e0ace8a1e1cf57c8455b709218ebf47a66abbfecea6e82",
   "scripts/validate_metadata.py": "2db06efe5055a96456de787b2387b03dfc3dd4bc0600d47280528b5b1f7b64b3",
   "Solution.lean": "3eab4963c4b5b26305bc55afad07b6a10e412986f45d4c036027f2da6aa19deb",
   "submission/SCOPE.json": "1bedc0d72c033373eef89f92e79a0567c38cf94fae2257596c9b59f6e44628b8"

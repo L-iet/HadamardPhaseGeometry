@@ -1,0 +1,40 @@
+{
+  "updatedAtUTC": "2026-11-27T03:23:18.693715+00:00",
+  "previousPublishedCommit": "a024d91dd21dac50360737d5ee6b6aa6731af650",
+  "changedNonProofSources": [
+    "scripts/submission_scope.py",
+    "scripts/test_submission_scope.py"
+  ],
+  "allLeanSourcesAndPinnedBuildInputsUnchanged": true,
+  "kernelProcessesRerun": false,
+  "leanBuildRerun": false,
+  "axiomAuditRerun": false,
+  "reason": "README reorganization, removal of prose-disclosure gates, and fresh-checkout test-fixture fixes. Existing actual builds, axiom audits and accepted proof exports remain valid because no Lean source, build input, target, permitted axiom or proof byte changed.",
+  "oldInventorySHA256": "aa7313fa6e23f7aa6df8b16bc858d5d357291e89dfd80fa6e51a40076df74a2f",
+  "newInventorySHA256": "995443467a74c4201550e0174cc1bb7410dd9c39a2eb6e4956fc1105d6629701",
+  "comparisonReports": [
+    {
+      "path": "submission/local-comparator-result.json",
+      "previousReportSHA256": "c8c9ee485efa48828518a506829a5c91905cbc55dc94a826a1ba3828d061536e",
+      "exportSHA256": {
+        "challenge": "59cedeb90568435f8cdf34ea464d17445bb4184c5ca1ee11f021b2cb3eb672b1",
+        "solution": "293409ab3fe1166882d3ec9b7c9868c95cb5da918803bf1eb1369432d9a41175"
+      },
+      "proofBytesUnchanged": true
+    }
+  ],
+  "tests": [
+    {
+      "transcript": "submission/maintenance-tests/test_submission_checks.log",
+      "SHA256": "6630e826fd27d6578143c222d6b73ecf3deb18237a536d89288f66c7a12e1b87",
+      "initialLakeDirectoryPresent": false,
+      "status": "passed"
+    },
+    {
+      "transcript": "submission/maintenance-tests/test_submission_scope.log",
+      "SHA256": "242e0e23a71f23f79bcfcfb064db07928e4ac7426e40e3450698fc9798a33fd2",
+      "initialLakeDirectoryPresent": false,
+      "status": "passed"
+    }
+  ]
+}
