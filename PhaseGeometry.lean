@@ -1,0 +1,42 @@
+module
+
+public import PhaseGeometry.Escape
+public import PhaseGeometry.Cayley
+public import PhaseGeometry.Finite
+public import PhaseGeometry.Quantization
+public import PhaseGeometry.Rounding
+public import PhaseGeometry.FlipCalculus
+public import PhaseGeometry.Layers
+public import PhaseGeometry.HadamardBridge
+public import PhaseGeometry.TrapCertificate
+public import PhaseGeometry.TrapOptimality
+public import PhaseGeometry.StripEscape
+public import PhaseGeometry.TensorTrap
+public import PhaseGeometry.RepairBudget
+public import PhaseGeometry.OrderFour
+public import PhaseGeometry.RowRepair
+
+public import PhaseGeometry.PhaseHessian
+
+public import PhaseGeometry.PhaseSaddle
+public import PhaseGeometry.PhasePairs
+public import PhaseGeometry.PhaseRigidity
+public import PhaseGeometry.IntegerEscape
+public import PhaseGeometry.PairEscape
+public import PhaseGeometry.CayleyBacktracking
+public import PhaseGeometry.RectangleExamples
+public import PhaseGeometry.RectangleSwitch
+public import PhaseGeometry.RankTwoFactorization
+public import PhaseGeometry.RankTwoQuantization
+public import PhaseGeometry.RankTwoSpectrum
+public import PhaseGeometry.OneEntryRepair
+public import PhaseGeometry.StarRepair
+public import PhaseGeometry.FourthPhase
+public import PhaseGeometry.QuantitativeRounding
+public import PhaseGeometry.ApproximateRounding
+public import PhaseGeometry.OperatorDeficit
+public import PhaseGeometry.FourPhaseSeparation
+public import PhaseGeometry.FourierCharacters
+public import PhaseGeometry.FourierNorm
+public import PhaseGeometry.DitaBlock
+public import PhaseGeometry.SignedComplexStructure

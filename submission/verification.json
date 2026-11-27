@@ -1,0 +1,24 @@
+{
+  "evidenceVerifiedAtUTC": "2026-11-26T22:03:09.445861+00:00",
+  "proofBuild": "passed",
+  "axiomAudit": "passed",
+  "localComparator": "passed dual-kernel checks, using fresh acceptance or revalidated byte-identical exported-proof receipts as recorded per group",
+  "localComparisonCheckedAtUTC": "2026-11-23T06:20:31.966417+00:00",
+  "leanKernelAccepted": true,
+  "nanodaAccepted": true,
+  "principalCoverageComplete": true,
+  "sandboxedRegistryVerification": false,
+  "registryVerificationScope": "Local diagnostics do not assert registry verification.",
+  "groupComparisonCheckedAtUTC": {
+    "main": "2026-11-23T06:20:31.966417+00:00"
+  },
+  "submissionReady": true,
+  "gitCommitsMade": false,
+  "proofHashRecord": "submission/proof-hashes.json",
+  "scope": "Declared configured results only; excluded manuscript results remain explicitly unsubmitted.",
+  "readinessMode": "local preparation of declared verified scope",
+  "sourceScope": "submission/SCOPE.json",
+  "preparationReport": "submission/submission-preparation.json",
+  "registrationPerformed": false,
+  "formalizationDevelopment": "paused"
+}

@@ -1,0 +1,16 @@
+{
+  "pages": 18,
+  "typesettingChecksPassed": true,
+  "pdfSHA256": "bc6edebe620b08e8eca978d8f4ee84cb8ef74cbfe33f3f4df83ba83c531f0c87",
+  "sourceHashes": {
+    "formalization-status.tex": "c1af14b3adec2822c446aecb0efb8253baab4d8c1ef9a73ffeadad6f8b65f9ab",
+    "main.tex": "290b28232075e42d62e7b4438b4ed97a2b3b74370ff3704daaedf52e6a75a8c8",
+    "sections/discrete_traps.tex": "9a670adad1d609b00c7ddb9521ccbfd04e6620e33653c26e1eed49e6a29dabe9",
+    "sections/layer_repairs.tex": "8d93302e36c1ffb456ef3ba9c6ac2f32bc42673e41c48566a8b6208e05c52b8a",
+    "sections/phase_escape.tex": "f79a6e0f627a5d978b1b91e73538d70b6669488edaa48cacfddafe9ff692f687",
+    "sections/phase_rounding.tex": "8c55de327295101f572d98f2c56f463e25bc1b2a250d32c8dd28ebf64356aa87",
+    "sections/quaternary.tex": "428b314de29606d8b5d7c7573eec888038c46e6b54cc7466e4efb97a6cbae0dc",
+    "sections/rank_defects.tex": "6b81886c38ee55e739629d92916a3656c2c03ac9082f2fe55369109bd8642233"
+  },
+  "scope": "Informal paper; formal coverage is recorded separately in ALIGNMENT.json"
+}

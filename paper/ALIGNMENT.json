@@ -1,0 +1,446 @@
+{
+  "project": "phase-geometry",
+  "status": "All 29 principal claims proved; local build, axiom audit and two-kernel comparison completed. Registry verification is separate.",
+  "claims": [
+    {
+      "id": "PG001",
+      "source": "round13/spectral/rank_two.tex",
+      "environment": "theorem",
+      "title": "Complete energy quantization at rank two",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.quantized_energy_minimum",
+        "PhaseGeometry.quantized_threshold_parameter",
+        "PhaseGeometry.rank_two_gram_determinant_identity",
+        "PhaseGeometry.rank_two_gram_discrete_quantization",
+        "PhaseGeometry.complete_rank_two_quantization",
+        "PhaseGeometry.complete_rank_two_attainment"
+      ],
+      "note": "Full actual rank2 sign-Gram classification: integer parameter1<=A<=n/2, energy8A(n-A), exact determinant magnitude, mathlib eigenvalue predicate gives precisely the two nonzero values +/-2sqrt(A(n-A)), universal minimum-energy bound. Conditional on an order-n Hadamard matrix, every admissible parameter is attained by changing exactly A entries in one row, with matching determinant and eigenvalues."
+    },
+    {
+      "id": "PG002",
+      "source": "round13/spectral/rank_two.tex",
+      "environment": "theorem",
+      "title": "Energy-only one-entry repair certificate",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.one_entry_hadamard_neighbor_unique",
+        "PhaseGeometry.real_completion_missing_row",
+        "PhaseGeometry.integer_completion_missing_row",
+        "PhaseGeometry.energy_threshold_star_structure",
+        "PhaseGeometry.energy_only_one_entry_repair",
+        "PhaseGeometry.low_rank_threshold_exact_repair",
+        "PhaseGeometry.checkIntegerHadamard_correct",
+        "PhaseGeometry.threshold_repair_candidates_singleton"
+      ],
+      "note": "Full energy-only theorem: sign matrix, order divisible by four, exact energy 8(n-1) implies unique one-entry Hadamard repair. Includes parity-star structure, integer missing-row completion, rank-at-most-two and energy-at-most-threshold consequence, and computable finite Boolean candidate enumeration with exactly one successful repair."
+    },
+    {
+      "id": "PG003",
+      "source": "round13/spectral/rank_two.tex",
+      "environment": "lemma",
+      "title": "Rectangular flips explain, but do not classify, rank two",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.rectangular_flip_rank_energy"
+      ],
+      "note": "Full actual rectangular sign switch, including empty supports; area<=order, exact Gram-defect energy8A(n-A), actual real Gram-defect rank2 for0<A<n, and actual mathlib Hadamard preservation atA=n. Derived from disjoint symmetric outer products and checked vector norm identities."
+    },
+    {
+      "id": "PG004",
+      "source": "round13/spectral/rank_two.tex",
+      "environment": "proposition",
+      "title": "Rank two does not ensure a one-row or one-column repair",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.rank_two_nonlocal_repair_examples"
+      ],
+      "note": "Full explicit order8/order12 counterexamples with actual real Gram-defect rank2, every actual Hadamard repair changes>=2rows,>=2columns and>=4entries; explicit Hadamard base attains4 changes. Actual real determinant of order12 example nonzero, via checked integer inverse certificate. Finite matrix identities kernel-checked; arbitrary-repair bounds use weighted defect-graph theorem."
+    },
+    {
+      "id": "PG005",
+      "source": "round14/spectral/spectral.tex",
+      "environment": "lemma",
+      "title": "Exact one- and two-entry changes",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.single_flip_energy_change",
+        "PhaseGeometry.two_flip_same_row",
+        "PhaseGeometry.two_flip_same_column",
+        "PhaseGeometry.two_flip_distinct_row_column",
+        "PhaseGeometry.single_flip_change_eight_times_odd",
+        "PhaseGeometry.single_flip_nonzero"
+      ],
+      "note": "Full principal statement checked in Lean, including universal matrix hypotheses and finite-path lower bounds where applicable."
+    },
+    {
+      "id": "PG006",
+      "source": "round14/spectral/spectral.tex",
+      "environment": "theorem",
+      "title": "An exact small trap and its optimal escape barrier",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.trap8_energy",
+        "PhaseGeometry.trap8_every_one_flip_ge160",
+        "PhaseGeometry.trap8_every_two_flips_nonnegative",
+        "PhaseGeometry.trap8_minimum_escape_distance",
+        "PhaseGeometry.trap8_minimum_escape_barrier"
+      ],
+      "note": "Full principal statement checked in Lean, including universal matrix hypotheses and finite-path lower bounds where applicable."
+    },
+    {
+      "id": "PG007",
+      "source": "round14/spectral/spectral.tex",
+      "environment": "theorem",
+      "title": "Infinite strict two-flip traps",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.Indexed.tensorTrap_isSign",
+        "PhaseGeometry.Indexed.tensorTrap_energy",
+        "PhaseGeometry.Indexed.tensorTrap_single_cost",
+        "PhaseGeometry.Indexed.tensorTrap_minimum_single_cost",
+        "PhaseGeometry.Indexed.tensorTrap_minimum_two_cost",
+        "PhaseGeometry.Indexed.tensorTrap_zero_energy_competitor",
+        "PhaseGeometry.Indexed.tensorTrap_strict_local_minimum",
+        "PhaseGeometry.Indexed.exists_power_two_hadamard",
+        "PhaseGeometry.Indexed.power_two_strict_traps"
+      ],
+      "note": "Actual integer tensor matrices: exact positive energy, attained minimum one- and two-entry increases, strictness for every distinct pair of cells, an actual same-order Hadamard competitor, and explicit power-of-two families. Independent specifications include the matrix definitions."
+    },
+    {
+      "id": "PG008",
+      "source": "round15/phase/main.tex",
+      "environment": "theorem",
+      "title": "Strict phase saddle at every nonorthogonal sign matrix",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.constructive_bilinear_escape",
+        "PhaseGeometry.positive_semidefinite_zero_orthogonal",
+        "PhaseGeometry.cayley_unit_circle",
+        "PhaseGeometry.phase_hessian_quadratic_identification",
+        "PhaseGeometry.phaseBilinearForm_row_value",
+        "PhaseGeometry.phase_energy_second_nonnegative_of_orthogonal",
+        "PhaseGeometry.columnPairDirection_firstGram",
+        "PhaseGeometry.columnPairDirection_quadratic_zero",
+        "PhaseGeometry.phaseBilinearForm_transpose",
+        "PhaseGeometry.phase_psd_uniform_cubic",
+        "PhaseGeometry.phase_strict_saddle_classification"
+      ],
+      "note": "Full classification for n >= 2 using actual second derivatives of the complex Gram-defect energy and mathlib Matrix.IsHadamard. Includes the singular case via left/right null-vector outer products. C2 regularity and actual Hessian identification are proved separately. Integer direction and exact rational backtracking are separate claims PG-A05 and PG-A06."
+    },
+    {
+      "id": "PG009",
+      "source": "round13/quaternary/quaternary.tex",
+      "environment": "proposition",
+      "title": "A signed complex-structure criterion",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.signed_intertwining_quaternary_forward",
+        "PhaseGeometry.signed_complex_structure_criterion"
+      ],
+      "note": "Full actual signed complex-structure iff theorem for real mathlib Hadamard H: signed permutation matrices with literal squares -I and HJc=JrH iff signed row/column operations and coordinate permutations yield realification((1+i)B), with literal fourth-root entries and actual mI Gram. Pairing derived from square=-I using positive-sign half; no assumed normal-form certificate. Converse covers full signed equivalence via multiplication/transpose closure and orthogonality. Also proves stronger forward construction using coordinate permutations alone. All principal phase records now have complete proofs and local independent kernel verification."
+    },
+    {
+      "id": "PG010",
+      "source": "round13/quaternary/quaternary.tex",
+      "environment": "theorem",
+      "title": "Exact criterion and quantitative separation",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.fourth_root_iff",
+        "PhaseGeometry.four_phase_gauge_iff_cross_ratios",
+        "PhaseGeometry.pivotDephase_hadamard_gram",
+        "PhaseGeometry.rhoFourth_le_one",
+        "PhaseGeometry.rhoFourth_one_iff_quaternary_phase_equivalent",
+        "PhaseGeometry.rhoFourth_phase_invariant",
+        "PhaseGeometry.rhoFourth_permutation_invariant",
+        "PhaseGeometry.equivalent_quaternary_distance_lower"
+      ],
+      "note": "Full actual Euclidean operator-norm theorem: rho<=1, equality iff unit row/column phases yield an actual quaternary Hadamard matrix, phase/permutation invariance, and normalized squared Frobenius distance >=(1-rho)/8 for all equivalent inputs and every fourth-root comparison matrix. Equality uses the previously proved zero-deficit pivot identity instead of a separate rank-one spectral classification. Positive order and actual input Gram explicit."
+    },
+    {
+      "id": "PG011",
+      "source": "round14/rounding/rounding.tex",
+      "environment": "theorem",
+      "title": "Finite dephasing and exact quaternary rounding",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.pivot_fourth_error_sum",
+        "PhaseGeometry.fourthGramDeficit_nonneg",
+        "PhaseGeometry.exists_pivot_fourth_error_le",
+        "PhaseGeometry.exists_fourth_root_rounding_bound",
+        "PhaseGeometry.exists_matrix_fourth_root_rounding",
+        "PhaseGeometry.rounded_gram_global_bound",
+        "PhaseGeometry.finite_dephasing_rounding_certificate",
+        "PhaseGeometry.finite_dephasing_even_rounding_certificate",
+        "PhaseGeometry.euclideanOperatorNorm_le_frobenius",
+        "PhaseGeometry.fourthGramDeficit_rho_bound",
+        "PhaseGeometry.finite_dephasing_nearest_rounding_certificate",
+        "PhaseGeometry.rho_nearest_rounding_certificate",
+        "PhaseGeometry.pivot_search_card"
+      ],
+      "note": "Full theorem: exact positive-order unit-modulus complex Hadamard input, actual fourth-power Gram deficit thresholds, literal nearest-fourth-root rounding, exact quaternary Hadamard output, total squared error bound, finite n^2 pivot domain, and sufficient condition expressed using actual mathlib Euclidean operator norm. Covers even/ordinary thresholds. Subsequent informal arithmetic-cost discussion is not a machine cost-model theorem."
+    },
+    {
+      "id": "PG012",
+      "source": "round14/rounding/rounding.tex",
+      "environment": "corollary",
+      "title": "Separation in the absence of a quaternary matrix",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.no_quaternary_deficit_lower",
+        "PhaseGeometry.no_quaternary_even_deficit_lower",
+        "PhaseGeometry.no_quaternary_rho_separation",
+        "PhaseGeometry.no_quaternary_even_rho_separation"
+      ],
+      "note": "Full actual deficit and actual Euclidean-operator-normalized rho separation bounds, ordinary n and1/n^3 and even-order2n and2/n^3, proved by contrapositive exact nearest-root finite rounding. Positive-order hypotheses explicit."
+    },
+    {
+      "id": "PG013",
+      "source": "round14/rounding/rounding.tex",
+      "environment": "proposition",
+      "title": "Two-objective certificate",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.row_gram_difference_bound",
+        "PhaseGeometry.gram_difference_global_bound",
+        "PhaseGeometry.rounded_gram_norm_approximation",
+        "PhaseGeometry.two_objective_rounding_certificate"
+      ],
+      "note": "Full actual unit-modulus matrix certificate. Any real beta bounding every actual off-diagonal complex Gram magnitude suffices when beta+sqrt(D/n) is less than sqrt2 at even order or1 otherwise. Produces exact fourth-root entries and exact nI Gram, without assuming orthogonality of input. Includes genuine Gram-difference analytic inequality and pivot phase preservation of correlation magnitudes. No search convergence assumed."
+    },
+    {
+      "id": "PG014",
+      "source": "round15/exchanges/main.tex",
+      "environment": "theorem",
+      "title": "An exact sum of independent row-layer energies",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.layered_gram",
+        "PhaseGeometry.layered_energy",
+        "PhaseGeometry.layered_hadamard_iff",
+        "PhaseGeometry.layered_flip_is_strip",
+        "PhaseGeometry.layered_strip_changed_card",
+        "PhaseGeometry.layered_strip_energy_change",
+        "PhaseGeometry.layered_row_replacement"
+      ],
+      "note": "Full principal statement checked in Lean, including universal matrix hypotheses and finite-path lower bounds where applicable."
+    },
+    {
+      "id": "PG015",
+      "source": "round15/exchanges/main.tex",
+      "environment": "proposition",
+      "title": "Exact escape barrier for strip moves",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.trap_tensor_energy",
+        "PhaseGeometry.trap_one_strip_energy_lower",
+        "PhaseGeometry.trap_two_strip_energy_lower",
+        "PhaseGeometry.strip_escape_energy_path",
+        "PhaseGeometry.trap_strip_minimum_steps",
+        "PhaseGeometry.trap_strip_minimum_barrier",
+        "PhaseGeometry.strip_escape_changes_three_m",
+        "PhaseGeometry.strip_escape_changes_only_one_row"
+      ],
+      "note": "Full principal statement checked in Lean, including universal matrix hypotheses and finite-path lower bounds where applicable."
+    },
+    {
+      "id": "PG016",
+      "source": "round15/exchanges/main.tex",
+      "environment": "theorem",
+      "title": "Four improving block-row updates repair the whole family",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.Indexed.repairBase_isSign",
+        "PhaseGeometry.Indexed.repairRowPath_isSign",
+        "PhaseGeometry.Indexed.repairBlock_energy",
+        "PhaseGeometry.Indexed.repairBlock_strict",
+        "PhaseGeometry.Indexed.repairBlock_row_update",
+        "PhaseGeometry.Indexed.repairBlock_endpoint",
+        "PhaseGeometry.Indexed.repairBlock_changed_count",
+        "PhaseGeometry.Indexed.repairRowPath_endpoints",
+        "PhaseGeometry.Indexed.repairRowPath_one_row",
+        "PhaseGeometry.Indexed.repairRowPath_cost",
+        "PhaseGeometry.Indexed.repairRowPath_strict",
+        "PhaseGeometry.Indexed.repairRowPath_step_count",
+        "PhaseGeometry.Indexed.repairRowPath_join",
+        "PhaseGeometry.Indexed.repairRowPath_start",
+        "PhaseGeometry.Indexed.repairRowPath_finish"
+      ],
+      "note": "The explicit five matrices have energies 152,120,96,56,0 times m^3. For positive factor order all four block-row replacements strictly improve energy. Four joined length-m paths implement 4m strictly improving actual row replacements, each with its exact energy change. The final matrix is mathlib Hadamard and exactly 7m^2 entries differ from the initial tensor trap. All matrices and paths are explicit."
+    },
+    {
+      "id": "PG-ESC",
+      "title": "Constructive bilinear zero-direction escape",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.constructive_bilinear_escape",
+        "PhaseGeometry.constructive_bilinear_escape_margin"
+      ],
+      "note": "Complete abstract bilinear lemma; principal phase-Hessian realization is not claimed."
+    },
+    {
+      "id": "PG-PSD",
+      "title": "Positive-semidefinite zero directions",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.positive_semidefinite_zero_orthogonal"
+      ],
+      "note": "Complete supporting lemma, not a replacement for a principal claim."
+    },
+    {
+      "id": "PG-CAYLEY",
+      "title": "Exact Cayley unit-circle identity",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.cayley_unit_circle"
+      ],
+      "note": "Complete supporting lemma, not a replacement for a principal claim."
+    },
+    {
+      "id": "PG-QUANT",
+      "title": "Quantized bottom energy",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.quantized_energy_minimum",
+        "PhaseGeometry.quantized_threshold_parameter"
+      ],
+      "note": "Complete supporting lemma, not a replacement for a principal claim."
+    },
+    {
+      "id": "PG-GAP",
+      "title": "Gaussian-integrality gap",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.gaussian_gap",
+        "PhaseGeometry.even_gaussian_gap"
+      ],
+      "note": "Complete supporting lemma, not a replacement for a principal claim."
+    },
+    {
+      "id": "PG-A01",
+      "title": "Bipartite factorization of a symmetric rank-two zero-diagonal defect",
+      "source": "round13/spectral/rank_two.tex",
+      "environment": "unnumbered claim",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.symmetricOuter_energy",
+        "PhaseGeometry.symmetricOuter_disjoint_rank_two",
+        "PhaseGeometry.symmetric_rank_two_disjoint_factorization"
+      ],
+      "note": "Full converse for every actual real symmetric matrix of rank2 with zero diagonal: nonzero factors with disjoint supports, exact symmetric outer-product factorization, and exact complete-bipartite nonzero-entry criterion including isolated vertices. Proof via invertible two-coordinate pivot minor and column-space dimension; no assumed spectral or factorization certificate."
+    },
+    {
+      "id": "PG-A02",
+      "title": "Weighted defect-graph repair lower bound",
+      "source": "round13/spectral/rank_two.tex",
+      "environment": "unnumbered claim",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.Indexed.repaired_pair_budget",
+        "PhaseGeometry.Indexed.weighted_repair_budget",
+        "PhaseGeometry.Indexed.weighted_repair_lower_bound",
+        "PhaseGeometry.Indexed.defect_graph_repair_lower_bound"
+      ],
+      "note": "Actual sign matrices and mathlib Hadamard repairs: the per-pair change budget, exact weighted incidence sum, arbitrary nonnegative weights and positive degree bound imply the stated entry-count lower bound. The paper-facing theorem sums each unordered edge once using i<j. Row change counts are finite cardinalities of actual differing entries."
+    },
+    {
+      "id": "PG-A03",
+      "title": "Exact fourth-power Fourier rank and orbit invariant",
+      "source": "round13/quaternary/quaternary.tex",
+      "environment": "unnumbered claim",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.characterMatrix_gram",
+        "PhaseGeometry.fourier_fourth_power",
+        "PhaseGeometry.characterMatrix_rank_image",
+        "PhaseGeometry.zmod_mul_image_card",
+        "PhaseGeometry.powered_fourier_character_rank",
+        "PhaseGeometry.fourth_fourier_character_rank",
+        "PhaseGeometry.powered_fourier_operator_sq",
+        "PhaseGeometry.powered_fourier_operator_norm",
+        "PhaseGeometry.fourier_rhoFourth",
+        "PhaseGeometry.fin_character_unit",
+        "PhaseGeometry.fin_fourier_hadamard_gram",
+        "PhaseGeometry.fin_powered_fourier_rank",
+        "PhaseGeometry.fourier_phase_accessible_iff_dvd_four",
+        "PhaseGeometry.fourier_rhoFourth_orbit"
+      ],
+      "note": "Full actual Fourier result: exact powered-character rank n/gcd(n,b), Fin/ZMod rank transport, actual Euclidean operator norm squared n*gcd(n,b), fourth-power rho=sqrt(gcd(n,4)/n), all-phase/permutation orbit formula, and four-phase accessibility iff n divides4. Unit entries and actual nI Gram explicit. Exact cyclic kernel/fiber cardinalities and regular-fiber indicator operator norm proved internally."
+    },
+    {
+      "id": "PG-A04",
+      "title": "Uniform Fourier-Dita block obstruction",
+      "source": "round13/quaternary/quaternary.tex",
+      "environment": "unnumbered claim",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.dita_unit",
+        "PhaseGeometry.dita_hadamard_gram",
+        "PhaseGeometry.dita_fourth_operator_sq_bound",
+        "PhaseGeometry.dita_rhoFourth_bound",
+        "PhaseGeometry.dita_equivalent_distance_bound",
+        "PhaseGeometry.dita_not_four_phase_accessible"
+      ],
+      "note": "Full actual flattened Fourier-Dita family: unit entries, exact rmI Gram when seed has rI Gram, arbitrary unit deformation phases, actual Euclidean fourth-power norm squared <=r^2*m*gcd(m,4), rho<=sqrt(gcd/m), all-phase/permutation normalized distance obstruction, and nonaccessibility if m does not divide4. Uses exact powered Gram factorization, regular frequency fibers and finite-CS supported matrix norm bound; no assumed analytic certificate."
+    },
+    {
+      "id": "PG-A05",
+      "title": "Integer strict-phase escape direction algorithm",
+      "source": "round15/phase/main.tex",
+      "environment": "unnumbered claim",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.integer_phase_direction_exists",
+        "PhaseGeometry.integer_phase_escape_search",
+        "PhaseGeometry.integer_pair_kernel_escape",
+        "PhaseGeometry.columnPairEscape_negative",
+        "PhaseGeometry.integer_pair_or_null_escape"
+      ],
+      "note": "Full exact pair-or-integer-nullspace certificate: explicit maximum absolute row-sum bound, negative-margin pair formula, transpose/row branch, and nonzero integer left/right null-vector outer product. Actual negative phase second derivative proved. Separately includes a terminating executable exhaustive integer search; no runtime estimate asserted."
+    },
+    {
+      "id": "PG-A06",
+      "title": "Finite rational-Cayley backtracking escape",
+      "source": "round15/phase/main.tex",
+      "environment": "unnumbered claim",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.rational_cayley_backtracking",
+        "PhaseGeometry.nonhadamard_rational_backtracking",
+        "PhaseGeometry.realCayleyEntry_quotient"
+      ],
+      "note": "Full finite exact rational-Cayley backtracking: atan phase path has original Hessian second variation, explicit rational real/imaginary coordinates and energy equal actual complex Gram-defect energy, least successful dyadic index terminates, every earlier index rejected, output entries unit modulus, strict actual decrease. Unconditional rational escape for every non-Hadamard sign matrix n>=2. Quotient formula independently specified."
+    },
+    {
+      "id": "PG-A07",
+      "title": "Integer rectangle formula for the phase Hessian",
+      "source": "round15/phase/main.tex",
+      "environment": "unnumbered claim",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.phase_integer_hessian_rectangle_formula"
+      ],
+      "note": "The actual complex phase matrix H_ia exp(i theta_ia), its full Gram-defect Frobenius entry energy, and global C2 regularity are formalized. Every actual mixed second derivative in standard coordinate directions equals the corresponding entry of a symmetric integer matrix with exactly the stated -4 upper-rectangle outer-product formula. The theorem pins both the energy-to-Gram identity and each integer matrix entry. The proof expands the actual energy into rectangle cosines, differentiates finite sums twice, and proves the factor-four ordered-to-upper rectangle count; it does not assume a Hessian certificate. New input definitions are repeated independently and compared with their bodies, not permitted as definition holes. Principal saddle and exact escape algorithms remain separate obligations."
+    },
+    {
+      "id": "PG-A08",
+      "title": "Order-four exhaustive local-minimum classification",
+      "source": "round14/spectral/spectral.tex",
+      "environment": "unnumbered claim",
+      "leanStatus": "proved",
+      "leanDeclarations": [
+        "PhaseGeometry.Indexed.switchSigns_energy",
+        "PhaseGeometry.Indexed.switchSigns_flip",
+        "PhaseGeometry.Indexed.normalizeSigns_properties",
+        "PhaseGeometry.Indexed.order_four_local_minimum_iff",
+        "PhaseGeometry.Indexed.normalizedFourHadamards_card",
+        "PhaseGeometry.Indexed.normalizedFourHadamards_exact"
+      ],
+      "note": "Kernel-checked enumeration of all 512 normalized sign matrices, exactly six distinct normalized Hadamard matrices, and full classification of arbitrary order-four sign matrices by proved row/column normalization preserving energy and every entry flip. The finite set is characterized using mathlib IsHadamard."
+    }
+  ],
+  "submissionScope": "Only principal claims mapped to configured, proved Comparator targets are submitted. Excluded statements remain in the paper with explicit status labels.",
+  "formalizationDevelopment": "Paused by the author on 26 November 2026; no further proofs developed in this release preparation."
+}

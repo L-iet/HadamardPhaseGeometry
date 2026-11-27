@@ -1,0 +1,9 @@
+{
+  "leanFiles": 47,
+  "intentionalChallengePlaceholders": 212,
+  "errors": [
+    "Missing verification artifact submission/comparator-result.json"
+  ],
+  "pendingPrincipalClaims": [],
+  "ready": false
+}

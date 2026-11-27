@@ -1,0 +1,20 @@
+{
+  "license": "Apache-2.0",
+  "mode": "Preparation of declared verified submission scope",
+  "allowedFoundationalAxioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "additionalAxiomsPermitted": false,
+  "proofHolesPermittedInSolutions": false,
+  "independentChallengesRetained": true,
+  "repeatedLocalIndependentKernelRuns": "Deferred by explicit author request; historical receipts preserved",
+  "preflightCommand": "python scripts/check_submission_preparation.py",
+  "strictReadinessCommand": "python scripts/check_submission.py --ready",
+  "strictReadinessGateUnchanged": true,
+  "notRegistryVerification": true,
+  "furtherFormalization": "paused by author",
+  "sandboxedScopeCommand": "python scripts/check_submission_preparation.py --require-sandbox",
+  "unsubmittedPrincipalClaims": []
+}

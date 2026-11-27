@@ -1,0 +1,75 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Gram defects, phase escape, and exact rounding",
+    "description": "Verified submission scope: 29 of 29 principal manuscript claim records, restricted to the declarations selected by each Comparator configuration. Gram defects, phase escape, and exact rounding. All 29 principal claims fully formalized using mathlib and original Apache-2.0 proofs. Exact coverage is tracked in paper/ALIGNMENT.json. Local full builds, axiom audits and NanoDa plus Lean kernel comparisons completed; trusted registry verification is an external gate.",
+    "authors": [
+      "Joshua Mark"
+    ],
+    "responsible_maintainers": [
+      "Joshua Mark"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO",
+      "math.FA"
+    ],
+    "msc2020": [
+      "05B20",
+      "68V20"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Gram defects, phase escape, and exact rounding research drafts",
+      "authors": [
+        "Joshua Mark"
+      ],
+      "type": "other",
+      "location": "paper/main.tex",
+      "relationship": "formalizes",
+      "note": "Consolidates prior local research notes; novelty unestablished. See provenance inventory."
+    },
+    {
+      "title": "A concise guide to complex Hadamard matrices",
+      "type": "paper",
+      "location": "https://arxiv.org/abs/quant-ph/0512154",
+      "relationship": "background",
+      "note": "Mathematical reference only; no source code imported. Exact substantive dependencies and classical inputs are described in the paper."
+    },
+    {
+      "title": "Informing the structure of complex Hadamard matrix spaces using a flow",
+      "type": "paper",
+      "location": "https://doi.org/10.3934/dcdss.2019147",
+      "relationship": "background",
+      "note": "Mathematical reference only; no source code imported. Exact substantive dependencies and classical inputs are described in the paper."
+    },
+    {
+      "title": "Switching operations for Hadamard matrices",
+      "type": "paper",
+      "location": "https://arxiv.org/abs/math/0507515",
+      "relationship": "background",
+      "note": "Mathematical reference only; no source code imported. Exact substantive dependencies and classical inputs are described in the paper."
+    }
+  ],
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "tool_setup": "Codex: proof development, consolidation and checks; no expert review claimed."
+      }
+    ]
+  },
+  "review": {
+    "status": "unchecked",
+    "notes": "Selected declarations have local build, axiom-audit and comparison evidence. This does not claim independent human review, whole-manuscript formalization beyond the declared scope, or Palomar registry acceptance."
+  },
+  "limitations": [
+    "Full Hadamard conjecture not proved.",
+    "Palomar acceptance and independent expert review not claimed.",
+    "Excluded principal claims: none. See submission/SCOPE.json and the paper formalization-status section. Private unfinished or unsubmitted developments are not included."
+  ],
+  "acknowledgements": "Joshua Mark ORCID: https://orcid.org/0009-0003-5905-2382. Lean/mathlib contributors and cited authors retain their credits. AI work is disclosed in automation.methods."
+}

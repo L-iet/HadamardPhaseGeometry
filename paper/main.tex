@@ -1,0 +1,149 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,hyperref}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\tr}{\operatorname{tr}}
+\setlength{\emergencystretch}{3em}
+\title{Phase geometry, discrete traps, and exact rounding for Hadamard matrices}
+\author{Joshua Mark\thanks{ORCID: \url{https://orcid.org/0009-0003-5905-2382}. AI tools assisted research, derivation, exposition, checking and formalization.}}
+\date{26 November 2026 --- declared formalization scope}
+\begin{document}\maketitle
+\begin{abstract}
+We study exact Gram-defect repair and the relation between discrete sign
+searches and continuous complex-phase searches. A minimal nonzero Gram
+energy certifies unique one-entry repair, while explicit tensor families
+trap every one- and two-entry move. Every non-Hadamard sign matrix is,
+nevertheless, a strict saddle in the phase landscape, with an exact
+rational escape algorithm. Four-phase orbit invariants obstruct some
+Fourier searches, and a constructive rounding certificate converts
+sufficiently small correlation and phase deficits to exact quaternary
+Hadamard matrices. Structured layer updates repair the explicit traps.
+These results do not prove all-order Hadamard existence.
+\end{abstract}
+\input{formalization-status}
+\section{Scope and proof accounting}
+The problem has two distinct constraints: orthogonality and the allowed
+entry alphabet. The paper keeps these separate. Gram repair exploits
+integer rigidity, continuous phase escape defeats discrete traps, and
+phase rounding supplies an explicit alphabet certificate when its
+quantitative hypotheses can actually be reached. No convergence to
+that certificate at arbitrary orders is claimed. All mathematical
+statements and proofs from the assigned research branches are retained
+below, including finite examples and their limitations.
+
+The companion Lean project uses mathlib and records exact theorem-level
+coverage in \texttt{ALIGNMENT.json}. All 29 principal claim records now
+have full Lean proofs, including the general strict-phase-saddle,
+rank-two classification, unique repair, phase rounding, signed
+complex-structure criterion, and Fourier-block obstruction. Full
+builds, axiom audits, and local NanoDa and Lean kernel comparisons
+check the configured source snapshot. These local diagnostics are
+separate from registry acceptance and independent expert review.
+The integer rectangle Hessian identity is formalized in
+\texttt{PhaseGeometry/PhaseHessian.lean}. The proof starts with the
+actual complex phase matrix and its Gram-defect energy, proves global
+$C^2$ regularity, and differentiates every standard coordinate slice
+twice. The resulting symmetric integer matrix has exactly the stated
+$-4$ rectangle outer-product formula. Its input definitions are repeated
+in the independent challenge and compared with their bodies; they are
+not permitted as definition holes. This result supplies the differential
+identity used by the phase-saddle argument; the subsequent matrix
+algebra and exact escape algorithms are also fully formalized and
+tracked separately.
+
+The infinite strict two-flip trap theorem is now formalized in
+\texttt{PhaseGeometry/TensorTrap.lean}. Its statements concern actual
+integer matrices and include attained exact flip costs, a same-order
+Hadamard competitor, and the family of orders $8\cdot2^r$ for $r\ge1$.
+Independent mathlib-only specifications repeat the matrix and energy
+definitions. This formalization does not assert that local search
+converges or supplies Hadamard matrices at every admissible order.
+The weighted defect-graph repair lower bound is also formalized in
+\texttt{PhaseGeometry/RepairBudget.lean}. For every actual Hadamard
+repair, each row count is the cardinality of its changed entries. The
+formal bound allows any positive upper bound on the maximum weighted
+degree; setting it to that maximum gives the paper's stated bound.
+The order-four classification is formalized in
+\texttt{PhaseGeometry/OrderFour.lean}. The kernel checks all $512$
+normalized matrices and counts six distinct normalized Hadamard
+matrices. A separately proved normalization preserves energy and
+commutes with every entry flip, yielding the classification for all
+order-four sign matrices, not only the enumerated representatives.
+The four-stage tensor repair is formalized in
+\texttt{PhaseGeometry/RowRepair.lean}, for a Hadamard factor of positive
+order. Besides the exact block energies and final Hadamard matrix,
+the formalization supplies four joined paths of $m$ actual row
+replacements, proves every step strictly improves energy, and counts
+exactly $7m^2$ differing entries between the initial and final matrices.
+\input{sections/rank_defects}
+\input{sections/discrete_traps}
+\input{sections/phase_escape}
+\input{sections/quaternary}
+\input{sections/phase_rounding}
+\input{sections/layer_repairs}
+\section{A formally checked algebraic component}
+\begin{theorem}[Constructive bilinear zero-direction escape]\label{PG-ESC}
+Let $B$ be a real bilinear form and let $v,w$ satisfy
+$B(v,v)=0$, $B(w,v)=B(v,w)=a>0$, and $B(w,w)\le ba$ with $b\ge0$.
+Then $y=(b+1)v-w$ obeys
+$B(y,y)\le-(b+2)a<0$.
+\end{theorem}
+\begin{proof}
+Bilinearity gives $B(cv-w,cv-w)=B(w,w)-2ca$.
+Set $c=b+1$ and apply the stated inequalities. This complete algebraic
+lemma is checked in \texttt{PhaseGeometry/Escape.lean}. Establishing its
+matrix-Hessian zero-direction and kernel hypotheses remains additional
+work for the principal saddle theorem. The actual phase-energy
+differentiation and integer Hessian identity are proved separately in
+\texttt{PhaseGeometry/PhaseHessian.lean}.
+\end{proof}
+\begin{lemma}[Positive-semidefinite zero directions]\label{PG-PSD}
+For a symmetric positive-semidefinite real bilinear form $B$,
+$B(v,v)=0$ implies $B(v,w)=0$ for every $w$.
+\end{lemma}
+\begin{proof}
+Put $a=B(v,w)$ and $b=B(w,w)\ge0$. The vector
+$(b+1)v-aw$ has quadratic value $-(b+2)a^2$, so positive
+semidefiniteness forces $a=0$. This argument is fully checked in Lean.
+\end{proof}
+\begin{lemma}[Exact Cayley unit-circle identity]\label{PG-CAYLEY}
+For every real $t$, the numbers
+$a=(1-t^2)/(1+t^2)$ and $b=2t/(1+t^2)$ satisfy $a^2+b^2=1$.
+\end{lemma}
+\begin{proof}
+The denominator is positive and the numerator identity is
+$(1-t^2)^2+4t^2=(1+t^2)^2$. This is checked algebraically in Lean;
+it does not alone prove termination of the phase-escape algorithm.
+\end{proof}
+\begin{lemma}[Quantized bottom energy]\label{PG-QUANT}
+For integers $n\ge2$, $1\le A$ and $2A\le n$,
+$8A(n-A)\ge8(n-1)$, with equality only when $A=1$.
+\end{lemma}
+\begin{proof}
+Subtract and factor as $8(A-1)(n-A-1)$. Both factors are
+nonnegative, and if $A>1$ both are positive. The integer arithmetic
+is fully checked in Lean, as part of the full rank classification.
+\end{proof}
+\begin{lemma}[Gaussian-integrality gap]\label{PG-GAP}
+If integers $a,b$ satisfy $a^2+b^2<1$, both vanish. If $a+b$ is even,
+the stronger condition $a^2+b^2<2$ also forces both to vanish.
+\end{lemma}
+\begin{proof}
+In the second case $a,b\in\{-1,0,1\}$; nonzero squares and parity
+exclude every case other than zero. Both statements are checked in Lean.
+\end{proof}
+\paragraph{Kernel-checked finite components.}
+The Lean project directly checks the actual integer Gram energies
+of the order-eight trap, every one-entry flip, its three-entry
+escape path, all four row-repair energy values, and the final
+Hadamard Gram matrix. These are finite kernel proofs using
+\texttt{decide}, without native evaluation. The universal one- and two-entry change formulas, the optimal base-trap
+escape distance and path barrier, and the full row-layer decomposition
+(including the mathlib Hadamard predicate and exact changed-entry count)
+are now proved in Lean. Other tensor and analytic principal results
+retain their explicit outstanding status.
+\end{document}

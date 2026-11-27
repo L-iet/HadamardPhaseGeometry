@@ -1,0 +1,11 @@
+{
+  "mode": "legacy original public main comparison acceptance",
+  "exports": {
+    "challenge": "59cedeb90568435f8cdf34ea464d17445bb4184c5ca1ee11f021b2cb3eb672b1",
+    "solution": "293409ab3fe1166882d3ec9b7c9868c95cb5da918803bf1eb1369432d9a41175"
+  },
+  "reportSHA256": "c7ebc041294b9f70539cfc6741751bb8ec9703272732b462e0233f53d6e0eb2e",
+  "logSHA256": "125a3b9b2884fddc9a2bb2354fe3ca1adcf8209d4f8115fb28898ec7d5b972e4",
+  "originalCheckerBinaryDigestsRecorded": false,
+  "registryVerification": false
+}

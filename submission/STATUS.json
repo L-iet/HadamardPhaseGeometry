@@ -1,0 +1,22 @@
+{
+  "project": "phase-geometry",
+  "paperPages": 18,
+  "comparedTheorems": 214,
+  "comparedDefinitions": 47,
+  "paperClaimRecords": 29,
+  "provedClaimRecords": 29,
+  "unfinishedClaimRecords": 0,
+  "unsubmittedPrincipalClaims": [],
+  "proofBuild": "passed",
+  "axiomAudit": "passed",
+  "auditedDeclarations": 261,
+  "localComparator": "passed dual-kernel checks, using fresh acceptance or revalidated byte-identical exported-proof receipts as recorded per group",
+  "paperSnapshotCurrent": true,
+  "submissionReady": true,
+  "readinessMode": "local preparation of declared verified scope",
+  "formalizationDevelopment": "paused",
+  "principalCoverageComplete": true,
+  "registryVerified": false,
+  "registrationPerformed": false,
+  "publicImmutableCommitRequired": true
+}

@@ -1,0 +1,7 @@
+PALOMAR COMPARISON ENTRY POINTS
+One public immutable commit and one configuration identify each entry.
+This list describes scope, not registry acceptance.
+
+comparator.json
+  214 proof targets; 47 concrete-definition targets.
+  Principal records wholly covered here: PG001, PG002, PG003, PG004, PG005, PG006, PG007, PG008, PG009, PG010, PG011, PG012, PG013, PG014, PG015, PG016, PG-ESC, PG-PSD, PG-CAYLEY, PG-QUANT, PG-GAP, PG-A01, PG-A02, PG-A03, PG-A04, PG-A05, PG-A06, PG-A07, PG-A08.
