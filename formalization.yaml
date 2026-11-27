@@ -2,7 +2,7 @@
   "version": "v0.4",
   "project": {
     "name": "Gram defects, phase escape, and exact rounding",
-    "description": "Every non-Hadamard real sign matrix has a direction of strictly negative curvature when its entries are allowed to vary through complex phases. We prove an energy-only criterion for unique one-entry repair and construct infinitely many matrices trapped under every one-entry and two-entry sign change. Further results classify rank-two Gram defects and provide constructive phase escape and exact rounding certificates. See README.md for the main theorem statements, RESULTS.md for further results, paper/main.pdf for proofs and citations, and TECHNICAL.md for formalization coverage and build details.",
+    "description": "Every non-Hadamard real sign matrix has a direction of strictly negative curvature when its entries are allowed to vary through complex phases. We prove an energy-only criterion for unique one-entry repair and construct infinitely many matrices trapped under every one-entry and two-entry sign change. Further results classify rank-two Gram defects and provide constructive phase escape and exact rounding certificates. We also characterize four-phase accessibility under row and column phases, prove a signed complex-structure criterion for the corresponding real Hadamard construction from quaternary matrices, and give quantitative Fourier-Dita obstructions showing when these phase-based families cannot reach fourth-root entries. See README.md for the main theorem statements, RESULTS.md for further results, paper/main.pdf for proofs and citations, and TECHNICAL.md for formalization coverage and build details.",
     "authors": [
       "Joshua Mark"
     ],
@@ -23,14 +23,14 @@
   },
   "sources": [
     {
-      "title": "Gram defects, phase escape, and exact rounding research drafts",
+      "title": "Phase geometry, discrete traps, and exact rounding for Hadamard matrices",
       "authors": [
         "Joshua Mark"
       ],
-      "type": "other",
+      "type": "paper",
       "location": "paper/main.tex",
       "relationship": "formalizes",
-      "note": "Consolidates prior local research notes; novelty unestablished. See provenance inventory."
+      "note": "The manuscript formalized by this project; its title-page author footnote records AI assistance in research, derivation, exposition, checking and formalization. Contribution account: https://github.com/L-iet/HadamardPhaseGeometry/blob/7c2915eeb0753a6fde7d811eed45742ef838f4bd/paper/main.tex#L12."
     },
     {
       "title": "A concise guide to complex Hadamard matrices",
@@ -58,9 +58,21 @@
     "methods": [
       {
         "method": "agent",
-        "tool_setup": "Codex: proof development, consolidation and checks; no expert review claimed."
+        "framework": "Codex",
+        "tool_setup": "AI-assisted research and mathematical exploration, derivation of statements and arguments, and development of examples presented in the paper."
+      },
+      {
+        "method": "agent",
+        "framework": "Codex",
+        "tool_setup": "AI-assisted proof development, consolidation, Lean formalization, and checking workflows."
+      },
+      {
+        "method": "agent",
+        "framework": "Codex",
+        "tool_setup": "AI-assisted mathematical exposition and manuscript preparation."
       }
-    ]
+    ],
+    "notes": "The material research, derivation, exposition, checking and formalization roles are credited in the manuscript contribution account: the title-page author footnote of paper/main.tex, line 12, and paper/main.pdf, title page. Its unchanged credit is also available at this pinned source: https://github.com/L-iet/HadamardPhaseGeometry/blob/7c2915eeb0753a6fde7d811eed45742ef838f4bd/paper/main.tex#L12. Authorship and responsible maintenance are recorded separately in the project fields."
   },
   "review": {
     "status": "unchecked",

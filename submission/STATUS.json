@@ -18,5 +18,6 @@
   "principalCoverageComplete": true,
   "registryVerified": false,
   "registrationPerformed": false,
-  "publicImmutableCommitRequired": true
+  "publicImmutableCommitRequired": true,
+  "reviewUpdate": "submission/palomar-review-update.json"
 }

@@ -1,10 +1,10 @@
 {
   "pages": 18,
   "typesettingChecksPassed": true,
-  "pdfSHA256": "bc6edebe620b08e8eca978d8f4ee84cb8ef74cbfe33f3f4df83ba83c531f0c87",
+  "pdfSHA256": "8b1116eb2e1494f809ea04de0275a184ef947be4dfd3164e780a6a40dacabb6a",
   "sourceHashes": {
     "formalization-status.tex": "c1af14b3adec2822c446aecb0efb8253baab4d8c1ef9a73ffeadad6f8b65f9ab",
-    "main.tex": "290b28232075e42d62e7b4438b4ed97a2b3b74370ff3704daaedf52e6a75a8c8",
+    "main.tex": "44104583be017f4e5e24ac66596b915c53cb8b3654ff17e344f7681e4acf2842",
     "sections/discrete_traps.tex": "9a670adad1d609b00c7ddb9521ccbfd04e6620e33653c26e1eed49e6a29dabe9",
     "sections/layer_repairs.tex": "8d93302e36c1ffb456ef3ba9c6ac2f32bc42673e41c48566a8b6208e05c52b8a",
     "sections/phase_escape.tex": "f79a6e0f627a5d978b1b91e73538d70b6669488edaa48cacfddafe9ff692f687",

@@ -18,10 +18,12 @@ searches and continuous complex-phase searches. A minimal nonzero Gram
 energy certifies unique one-entry repair, while explicit tensor families
 trap every one- and two-entry move. Every non-Hadamard sign matrix is,
 nevertheless, a strict saddle in the phase landscape, with an exact
-rational escape algorithm. Four-phase orbit invariants obstruct some
-Fourier searches, and a constructive rounding certificate converts
-sufficiently small correlation and phase deficits to exact quaternary
-Hadamard matrices. Structured layer updates repair the explicit traps.
+rational escape algorithm. A signed complex-structure criterion characterizes the real Hadamard
+matrices equivalent to the quaternary realification construction.
+Four-phase accessibility invariants and a quantitative Fourier--Dita
+obstruction identify phase-based families that cannot reach fourth-root
+entries. A constructive rounding certificate converts sufficiently small
+correlation and phase deficits to exact quaternary Hadamard matrices. Structured layer updates repair the explicit traps.
 These results do not prove all-order Hadamard existence.
 \end{abstract}
 \input{formalization-status}
@@ -44,7 +46,7 @@ builds, axiom audits, and local NanoDa and Lean kernel comparisons
 check the configured source snapshot. These local diagnostics are
 separate from registry acceptance and independent expert review.
 The integer rectangle Hessian identity is formalized in
-\texttt{PhaseGeometry/PhaseHessian.lean}. The proof starts with the
+\path{PhaseGeometry/PhaseHessian.lean}. The proof starts with the
 actual complex phase matrix and its Gram-defect energy, proves global
 $C^2$ regularity, and differentiates every standard coordinate slice
 twice. The resulting symmetric integer matrix has exactly the stated
@@ -95,11 +97,15 @@ $B(y,y)\le-(b+2)a<0$.
 \begin{proof}
 Bilinearity gives $B(cv-w,cv-w)=B(w,w)-2ca$.
 Set $c=b+1$ and apply the stated inequalities. This complete algebraic
-lemma is checked in \texttt{PhaseGeometry/Escape.lean}. Establishing its
-matrix-Hessian zero-direction and kernel hypotheses remains additional
-work for the principal saddle theorem. The actual phase-energy
-differentiation and integer Hessian identity are proved separately in
-\texttt{PhaseGeometry/PhaseHessian.lean}.
+lemma is checked in \texttt{PhaseGeometry/Escape.lean}. Its
+matrix-Hessian zero-direction and kernel arguments are also established
+in the selected development: \path{PhaseGeometry/PhaseSaddle.lean}
+identifies the actual Hessian form, \path{PhaseGeometry/PhasePairs.lean}
+proves the pair-direction identities, and
+\path{PhaseGeometry/PhaseRigidity.lean} proves the full strict-saddle
+classification, including the singular case. The actual phase-energy
+differentiation and integer rectangle Hessian identity are proved in
+\path{PhaseGeometry/PhaseHessian.lean}.
 \end{proof}
 \begin{lemma}[Positive-semidefinite zero directions]\label{PG-PSD}
 For a symmetric positive-semidefinite real bilinear form $B$,
@@ -117,7 +123,9 @@ $a=(1-t^2)/(1+t^2)$ and $b=2t/(1+t^2)$ satisfy $a^2+b^2=1$.
 \begin{proof}
 The denominator is positive and the numerator identity is
 $(1-t^2)^2+4t^2=(1+t^2)^2$. This is checked algebraically in Lean;
-it does not alone prove termination of the phase-escape algorithm.
+the separate selected integer-direction and rational-backtracking
+results establish termination of the stated finite escape procedures
+and the strict decrease of the actual Gram-defect energy.
 \end{proof}
 \begin{lemma}[Quantized bottom energy]\label{PG-QUANT}
 For integers $n\ge2$, $1\le A$ and $2A\le n$,
@@ -144,6 +152,11 @@ Hadamard Gram matrix. These are finite kernel proofs using
 \texttt{decide}, without native evaluation. The universal one- and two-entry change formulas, the optimal base-trap
 escape distance and path barrier, and the full row-layer decomposition
 (including the mathlib Hadamard predicate and exact changed-entry count)
-are now proved in Lean. Other tensor and analytic principal results
-retain their explicit outstanding status.
+are proved in Lean. The infinite strict tensor traps, actual
+phase-Hessian identity and strict-saddle classification, signed
+complex-structure criterion, four-phase accessibility and Fourier--Dita
+obstruction, and analytic rounding results also have selected Lean
+proofs. All 29 principal claim records are covered; the exact theorem
+and definition targets are listed in \texttt{comparator.json} and mapped
+to the manuscript in \texttt{ALIGNMENT.json}.
 \end{document}

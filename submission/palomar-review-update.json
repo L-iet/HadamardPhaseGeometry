@@ -1,0 +1,35 @@
+{
+  "updatedAtUTC": "2026-11-27T05:23:01.306877+00:00",
+  "previousPublishedCommit": "7c2915eeb0753a6fde7d811eed45742ef838f4bd",
+  "changedMetadataFields": [
+    "project.description",
+    "sources",
+    "automation"
+  ],
+  "manuscriptChanges": [
+    "Corrected obsolete matrix-Hessian hypothesis status",
+    "Corrected obsolete tensor/analytic outstanding status",
+    "Clarified selected finite escape/backtracking status",
+    "Added signed complex-structure and Fourier-Dita/accessibility family to manuscript abstract"
+  ],
+  "changedVerifiedInventoryFiles": [
+    "formalization.yaml"
+  ],
+  "previousMetadataSHA256": "ac4c811e41e517c7dea19225fc4ed499de629937921b9b2fcdd2a1dc2f2dd977",
+  "newMetadataSHA256": "07e46b340a8055e41ecf642694016aa7080014af40a8a6897e0a3ffc00a31cfc",
+  "previousComparisonReportSHA256": "e94b3318325ebacb551c204018a0269641b603a45b511b7c4566a24105e149a3",
+  "proofExportsSHA256": {
+    "challenge": "59cedeb90568435f8cdf34ea464d17445bb4184c5ca1ee11f021b2cb3eb672b1",
+    "solution": "293409ab3fe1166882d3ec9b7c9868c95cb5da918803bf1eb1369432d9a41175"
+  },
+  "allLeanSourcesTargetsAndBuildInputsUnchanged": true,
+  "mathematicalTheoremStatementsUnchanged": true,
+  "paperRebuilt": true,
+  "newPaperPDFSHA256": "8b1116eb2e1494f809ea04de0275a184ef947be4dfd3164e780a6a40dacabb6a",
+  "paperTypesettingChecksPassed": true,
+  "paperSourceBundleSHA256": "9bcd9efe64c3898b9ae20784c318d4442b91aa6fd510e5ecf3cdb50763f87f58",
+  "localLeanBuildRerun": false,
+  "localComparatorRerun": false,
+  "localKernelChecksRerun": false,
+  "evidencePolicy": "The paper narrative and metadata are corrected; mathematical proof sources and accepted proof bytes are unchanged. Original proof-check timestamps and evidence are retained, not represented as fresh checks."
+}
